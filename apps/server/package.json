@@ -1,0 +1,13 @@
+{
+  "name": "@skyboard/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@skyboard/protocol": "*",
+    "@skyboard/rules": "*",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": { "@types/express": "^5.0.1" }
+}

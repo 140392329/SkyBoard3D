@@ -1,0 +1,74 @@
+[
+  {
+    "id": "plane-reference",
+    "transparent": false,
+    "prompt": "Use case: stylized-concept. Image 1 is the original SkyBoard3D art direction and palette reference; create a separate original game asset. Bright stylized toy-like miniature aviation diorama, floating grassy rocky islands above soft white clouds, rounded colorful plastic surfaces, warm daylight, soft ambient occlusion, clean readable shapes. Palette coral red #E95A50, sunshine #F5C542, sky blue #3D91E8, green #52B86A. No photorealism, no brand, no writing, no watermark. Asset type: hard-surface 3D modeling turnaround sheet. Three precisely matched orthographic views of ONE compact red vintage propeller toy from the reference: side, top and nose-on views in three separate zones of one landscape sheet. Preserve a plump glossy red fuselage, cream ring around the rotary cowling, dark two-blade propeller with ochre tips, blue glass bubble cockpit, cream racing stripe, rounded straight low monoplane wing, distinctive red vertical tail fin with cream stripe, small exposed black landing wheels. Neutral pale warm gray blank studio background. No labels, arrows, grids, borders or extra aircraft.",
+    "date": "2026-12-08",
+    "version": 1,
+    "tool": "Codex built-in image_gen",
+    "reference": "assets/reference/skyboard-concept.png"
+  },
+  {
+    "id": "airport-reference",
+    "transparent": false,
+    "prompt": "Use case: stylized-concept. Image 1 is the original SkyBoard3D art direction and palette reference; create a separate original game asset. Bright stylized toy-like miniature aviation diorama, floating grassy rocky islands above soft white clouds, rounded colorful plastic surfaces, warm daylight, soft ambient occlusion, clean readable shapes. Palette coral red #E95A50, sunshine #F5C542, sky blue #3D91E8, green #52B86A. No photorealism, no brand, no writing, no watermark. Asset type: modular airfield 3D modeling reference sheet. Isolated ground components shown as one clearly arranged miniature airport kit on neutral warm-gray, with a dominant 3/4 isometric view and smaller front and side indications. The dominant objects are an arched coral barrel-vault hangar with cream edge trim and corrugated dark open door, a stepped ivory control tower with octagonal blue glazing and a coral flag, four numbered-free parking bays and a small windsock beside a short runway. Match the reference scale, warm soft toy finish and materials. Clean object silhouettes, no labels, no text, no UI.",
+    "date": "2026-12-08",
+    "version": 1,
+    "tool": "Codex built-in image_gen",
+    "reference": "assets/reference/skyboard-concept.png"
+  },
+  {
+    "id": "tiles-reference",
+    "transparent": false,
+    "prompt": "Use case: stylized-concept. Image 1 is the original SkyBoard3D art direction and palette reference; create a separate original game asset. Bright stylized toy-like miniature aviation diorama, floating grassy rocky islands above soft white clouds, rounded colorful plastic surfaces, warm daylight, soft ambient occlusion, clean readable shapes. Palette coral red #E95A50, sunshine #F5C542, sky blue #3D91E8, green #52B86A. No photorealism, no brand, no writing, no watermark. Asset type: separate tabletop tile modeling reference. A tidy horizontal lineup of four separated softly beveled square aviation board pieces with rounded corners, cream underlay, shallow faceted toy plastic highlights: coral normal with circular ivory mark; golden takeoff tile with white aircraft glyph; sky blue directional tile with arrow; leaf green home tile with star. Three-quarter isometric studio view with readable thickness and proportions, neutral pale warm backdrop, roomy gutters. No text, no UI.",
+    "date": "2026-12-08",
+    "version": 1,
+    "tool": "Codex built-in image_gen",
+    "reference": "assets/reference/skyboard-concept.png"
+  },
+  {
+    "id": "lobby-hero",
+    "transparent": false,
+    "prompt": "Use case: stylized-concept. Image 1 is the original SkyBoard3D art direction and palette reference; create a separate original game asset. Bright stylized toy-like miniature aviation diorama, floating grassy rocky islands above soft white clouds, rounded colorful plastic surfaces, warm daylight, soft ambient occlusion, clean readable shapes. Palette coral red #E95A50, sunshine #F5C542, sky blue #3D91E8, green #52B86A. No photorealism, no brand, no writing, no watermark. Asset type: wide landscape 16:9 video game lobby key art. An extraordinary lush miniature airfield archipelago drifting above clouds, viewed in a close high oblique camera, with one large foreground mint-and-sky-blue aviation island on the right third. Small blue propeller plane banks out of the island toward the upper middle, with four tiny colored hangar islands and toy board-track sections in the middle distance. Cascading tiny icy-blue waterfall, crisp grassy edges, ivory hangar trim, sunny clouds, soft atmospheric layering. Keep the left third predominantly open light sky for live interface text with a smooth quiet backdrop. Artwork to every edge, absolutely no baked in game title, copy, frames, logos, menus, icons or buttons.",
+    "date": "2026-12-08",
+    "version": 1,
+    "tool": "Codex built-in image_gen",
+    "reference": "assets/reference/skyboard-concept.png"
+  },
+  {
+    "id": "ui-icons",
+    "transparent": true,
+    "prompt": "Use case: stylized-concept. Image 1 is the original SkyBoard3D art direction and palette reference; create a separate original game asset. Bright stylized toy-like miniature aviation diorama, floating grassy rocky islands above soft white clouds, rounded colorful plastic surfaces, warm daylight, soft ambient occlusion, clean readable shapes. Palette coral red #E95A50, sunshine #F5C542, sky blue #3D91E8, green #52B86A. No photorealism, no brand, no writing, no watermark. Asset type: production game UI icon atlas, genuine transparent background. Exactly seven small centered and clearly separated toy-render icons laid out in a precise 3 by 3 grid with uniform square cells, generous transparent gutters and no overlap. Row 1 left to right: ivory die with coral pips, arched sky blue hangar, cream speech bubble with three blue dots. Row 2: blue propeller aircraft, gold star trophy, ivory gear with blue center. Row 3 first cell: small white cloud with yellow sun. Last two cells completely transparent. Soft bevel, subtle ground-free shading, readable silhouettes at 40 px, zero text, zero backgrounds, no tile cards, no checkerboard pattern. Request real RGBA alpha suitable for cutting every icon into its own PNG.",
+    "date": "2026-12-08",
+    "version": 1,
+    "tool": "Codex built-in image_gen",
+    "reference": "assets/reference/skyboard-concept.png"
+  },
+  {
+    "id": "cloud-sprite",
+    "transparent": true,
+    "prompt": "Use case: stylized-concept. Image 1 is the SkyBoard3D art direction reference. Create one separate original production game asset. Stylized cheerful miniature aviation world, warm daylight, soft ambient occlusion, toy-like proportions and clean forms. No text, no logos, no watermark. Asset type: sky billboard for an interactive 3D floating-island board game. Render ONE long, airy cumulus cloud bank of interlocking soft white puffs, in the diffuse illustrated 3D style of the reference. Silhouette horizontal 3:1, irregular broad bottom wisps gently feathering into transparent alpha. Bright white and warm pearl on top, extremely pale lavender-blue shading underneath, no dark gray. Floating cloud only, centered with 10% clear transparent margin on every edge. Actual transparent RGBA outside the cloud, no sky color, horizon, hard matte or checkerboard.",
+    "date": "2026-12-08",
+    "version": 1,
+    "tool": "Codex built-in image_gen",
+    "reference": "assets/reference/skyboard-concept.png"
+  },
+  {
+    "id": "grass-texture",
+    "transparent": false,
+    "prompt": "Use case: stylized-concept. Image 1 is the SkyBoard3D art direction reference. Create one separate original production game asset. Stylized cheerful miniature aviation world, warm daylight, soft ambient occlusion, toy-like proportions and clean forms. No text, no logos, no watermark. Asset type: square seamless repeating diffuse/albedo texture for the grass tops of 3D miniature islands. Orthographic directly overhead flat-lit stylized close crop of cheerful short green meadow turf with painterly moss texture and sparse very small blade clusters. Bright meadow grass colors lime green, fresh yellow-green and rich leaf accents, gentle mid-frequency tone variation. Fine lightly stylized grain, no tall tufts, stones, flowers, objects, highlights, directional cast shadows or vignette. Four edges must match seamlessly as a repeat with uniform lighting and no seam or border. Full-frame square texture.",
+    "date": "2026-12-08",
+    "version": 1,
+    "tool": "Codex built-in image_gen",
+    "reference": "assets/reference/skyboard-concept.png"
+  },
+  {
+    "id": "effects",
+    "transparent": true,
+    "prompt": "Use case: stylized-concept. Image 1 is the SkyBoard3D art direction reference. Create one separate original production game asset. Stylized cheerful miniature aviation world, warm daylight, soft ambient occlusion, toy-like proportions and clean forms. No text, no logos, no watermark. Asset type: three separate game VFX sprites in one clean horizontal strip. First sprite a compact horizontal pale cyan and ivory propeller slipstream with a soft curved teardrop taper, second sprite a single gold-white four-point glint with two tiny satellites, third sprite a small rounded light blue-white dissipating exhaust puff. Exactly three elements, equal-size cells, centered with generous transparent gutters, no overlap. Match the airy soft toy-like aviation aesthetic. Genuine RGBA transparent surrounding background, no type, plane, tile background or checkerboard.",
+    "date": "2026-12-08",
+    "version": 1,
+    "tool": "Codex built-in image_gen",
+    "reference": "assets/reference/skyboard-concept.png"
+  }
+]

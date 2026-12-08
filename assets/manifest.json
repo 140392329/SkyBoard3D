@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "promptLog": "assets/generation-prompts.json",
+  "assets": [
+    {
+      "id": "concept",
+      "priority": "P0",
+      "path": "assets/reference/skyboard-concept.png",
+      "type": "reference",
+      "status": "complete",
+      "source": "ChatGPT image generation",
+      "use": "Original style reference",
+      "pixels": [
+        1672,
+        941
+      ],
+      "alpha": false,
+      "sha256": "88ef13f5c4a4deb44f6ba4d2a8b752c4b9c445f1f7be320fb80d12fec14eb2de"
+    },
+    {
+      "id": "plane-reference",
+      "priority": "P0",
+      "path": "assets/generated/plane-reference.png",
+      "type": "image",
+      "status": "complete",
+      "source": "Codex built-in image_gen",
+      "use": "Blender aircraft modeling reference",
+      "pixels": [
+        1774,
+        887
+      ],
+      "alpha": false
+    },
+    {
+      "id": "airport-reference",
+      "priority": "P0",
+      "path": "assets/generated/airport-reference.png",
+      "type": "image",
+      "status": "complete",
+      "source": "Codex built-in image_gen",
+      "use": "Blender airfield modeling reference",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "alpha": false
+    },
+    {
+      "id": "tiles-reference",
+      "priority": "P0",
+      "path": "assets/generated/tiles-reference.png",
+      "type": "image",
+      "status": "complete",
+      "source": "Codex built-in image_gen",
+      "use": "Blender tile modeling reference",
+      "pixels": [
+        2172,
+        724
+      ],
+      "alpha": false
+    },
+    {
+      "id": "lobby-hero",
+      "priority": "P0",
+      "path": "assets/generated/lobby-hero.webp",
+      "type": "image",
+      "status": "complete",
+      "source": "Codex built-in image_gen",
+      "use": "Lobby art, encoded as WebP with Pillow",
+      "original": "assets/generated/source/lobby-hero.png",
+      "pixels": [
+        1672,
+        941
+      ],
+      "alpha": false
+    },
+    {
+      "id": "ui-icons",
+      "priority": "P0",
+      "path": "assets/generated/ui-icons/",
+      "type": "image-set",
+      "status": "complete",
+      "source": "Codex built-in image_gen",
+      "use": "Seven game UI crops from the RGBA atlas, including a weather icon for future UI",
+      "original": "assets/generated/source/ui-icons-atlas.png",
+      "files": [
+        "chat.png",
+        "dice.png",
+        "hangar.png",
+        "plane.png",
+        "settings.png",
+        "trophy.png",
+        "weather.png"
+      ],
+      "pixels": {
+        "chat.png": [
+          192,
+          192
+        ],
+        "dice.png": [
+          192,
+          192
+        ],
+        "hangar.png": [
+          192,
+          192
+        ],
+        "plane.png": [
+          192,
+          192
+        ],
+        "settings.png": [
+          192,
+          192
+        ],
+        "trophy.png": [
+          192,
+          192
+        ],
+        "weather.png": [
+          192,
+          192
+        ]
+      },
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "cloud-sprite",
+      "priority": "P1",
+      "path": "assets/generated/cloud-sprite.png",
+      "type": "image",
+      "status": "complete",
+      "source": "Codex built-in image_gen",
+      "use": "Camera-facing cloud texture in world space, downsampled with Pillow",
+      "original": "assets/generated/source/cloud-sprite.png",
+      "pixels": [
+        1024,
+        341
+      ],
+      "alpha": true,
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "grass-texture",
+      "priority": "P1",
+      "path": "assets/generated/grass-texture.webp",
+      "type": "image",
+      "status": "complete",
+      "source": "Codex built-in image_gen",
+      "use": "UV-mapped island ground, mirrored into a seamless lossless WebP",
+      "original": "assets/generated/source/grass-texture.png",
+      "pixels": [
+        512,
+        512
+      ],
+      "alpha": false
+    },
+    {
+      "id": "effects",
+      "priority": "P1",
+      "path": "assets/generated/effects/",
+      "type": "image-set",
+      "status": "complete",
+      "source": "Codex built-in image_gen",
+      "use": "Flight trail, arrival and jump sparkle, takeoff and capture smoke, cropped and edge-feathered with Pillow",
+      "original": "assets/generated/source/effects-atlas.png",
+      "files": [
+        "smoke.png",
+        "sparkle.png",
+        "trail.png"
+      ],
+      "pixels": {
+        "smoke.png": [
+          384,
+          256
+        ],
+        "sparkle.png": [
+          256,
+          256
+        ],
+        "trail.png": [
+          384,
+          256
+        ]
+      },
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "plane-model",
+      "priority": "P0",
+      "path": "assets/generated/models/plane.glb",
+      "type": "3d-or-procedural",
+      "status": "complete",
+      "source": "Blender 4.5.17 via tools/blender/build_models.py, using GPT Image modeling references",
+      "use": "Y-up meter scale GLB, ground-level origin, +Z forward, named Propeller pivot"
+    },
+    {
+      "id": "airport-model",
+      "priority": "P0",
+      "path": "assets/generated/models/airport.glb",
+      "type": "3d-or-procedural",
+      "status": "complete",
+      "source": "Blender 4.5.17 via tools/blender/build_models.py, using GPT Image modeling references",
+      "use": "Y-up meter scale GLB, +Z toward ring, named Hangar and ControlTower"
+    },
+    {
+      "id": "board-model",
+      "priority": "P0",
+      "path": "assets/generated/models/board.glb",
+      "type": "3d-or-procedural",
+      "status": "complete",
+      "source": "Blender 4.5.17 via tools/blender/build_models.py, using GPT Image modeling references",
+      "use": "Four named instanced tile shapes plus the central ArrivalHub"
+    },
+    {
+      "id": "world-terrain",
+      "priority": "P0",
+      "path": "apps/web/src/world/scenery.ts",
+      "type": "3d-or-procedural",
+      "status": "complete",
+      "source": "Three.js procedural islands, cliffs, plant meshes, track support, waterfalls and fallback cloud geometry"
+    },
+    {
+      "id": "die-model",
+      "priority": "P0",
+      "path": "apps/web/src/world/dice.ts",
+      "type": "3d-or-procedural",
+      "status": "complete",
+      "source": "Three.js rounded die and six procedurally placed pip patterns"
+    },
+    {
+      "id": "ui-controls",
+      "priority": "P0",
+      "path": "apps/web/package.json",
+      "type": "ui",
+      "status": "complete",
+      "source": "Lucide React control and navigation icons with dependency license"
+    },
+    {
+      "id": "game-audio",
+      "priority": "P0",
+      "path": "apps/web/src/presentation.ts",
+      "type": "audio",
+      "status": "complete",
+      "source": "Web Audio oscillator tones synthesized in the browser"
+    }
+  ]
+}
