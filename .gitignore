@@ -6,3 +6,6 @@ test-results/
 *.pyc
 __pycache__/
 
+output/*.tar.gz
+output/*.zip
+.DS_Store

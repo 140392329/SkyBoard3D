@@ -1,5 +1,13 @@
 # SkyBoard 3D 开发进度
 
+## 2026-12-08 · 公网部署完成
+
+- 入口 `https://skyboard3d.deepseek5f.xyz`，服务器 `/opt/skyboard3d`，容器 `skyboard3d`，镜像 `skyboard3d:20261208`。主机仅监听 127.0.0.1:7895，经 Cloudflare Tunnel 提供 HTTPS/WSS；配置及更新步骤见 deploy/README.md。
+- 实际执行 npm.cmd test：11 项通过；npm.cmd run build：类型检查与构建通过。Docker Hub 直连超时，改用镜像源拉取 Node 22 Alpine 后构建成功。
+- 首轮公网 404，确认隧道云端配置覆盖本地 ingress。备份原配置、保留全部路由并添加游戏入口后，公网 /health 返回 ok。
+- SKYBOARD_URL 指向正式公网地址执行 npm.cmd run test:browser：桌面单机、390×844 手机触控、双独立客户端建房加入、准备开局、骰点同步、聊天及刷新恢复均通过。另以仅 websocket 传输建立 WSS 连接成功；截图保存于 output/playwright。
+- 容器设置非 root、自动重启、256MB 内存和 0.5 核 CPU 上限。既有服务保持运行。未做异地真人双设备和长期并发测试；房间仍为内存存储，重启会清空对局。现有美术与玩法保持不变。
+
 当前基线已完成。经典单机、房间联机、AI 美术和 Blender 模型均已接入，Windows 构建版通过基础浏览器验收。恢复工作时从 README.md 和 docs/TEST_REPORT.md 开始。后续任务可按需要验证实际手机和外网环境，再扩展娱乐模式。
 
 ## 2026-12-08 · 阶段 A

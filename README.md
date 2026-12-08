@@ -2,6 +2,8 @@
 
 经典飞行棋的 3D 网页游戏。驾驶四架螺旋桨飞机穿越浮空机场，在 52 格环路和本色终点航道上与 AI 或机友对局。
 
+在线入口：[天空飞行棋](https://skyboard3d.deepseek5f.xyz)。手机和电脑可使用相同房间码联机。服务器运行和更新说明见 [部署说明](deploy/README.md)。
+
 ## Windows 启动
 
 在项目根目录打开 PowerShell。需要 Node.js 20.19 或更新版本。
